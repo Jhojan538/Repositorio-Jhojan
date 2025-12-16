@@ -1,0 +1,75 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* HERO */
+.hero {
+  min-height: 45vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+}
+
+/* SECCIONES */
+.section-light {
+  padding: 3rem 0;
+  background-color: #f8f9fa;
+}
+
+.section-dark {
+  padding: 3rem 0;
+  background-color: lab(52.57% -9.05 51.94);
+}
+
+/* PERFIL */
+.perfil-img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+}
+
+
+/* CARDS */
+/* Card general */
+.catalogo-card {
+  border-radius: 1.2rem;
+  border: none;
+  padding: 1rem;
+}
+
+/* Caja fija para la imagen */
+.catalogo-img-box {
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Imagen sin deformarse */
+.catalogo-img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+
+
+
+/* FORM */
+form h5 {
+  border-bottom: 2px solid lab(52.57% -9.05 51.94);
+  padding-bottom: 0.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
